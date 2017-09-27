@@ -48,8 +48,8 @@ Here is an exemple :
         "step1": {                       //id of the step must be unique
             "name": "step1",             // name of the step
             "start": "WHENCREATED",      // property scriptname of the start date
-            "end": "GOLIVEDATE",         // property scriptname of the end date, will be set to 
-                                         // current if the date is not set
+            "end": "GOLIVEDATE",         // property scriptname of the end date,  
+                                         // will be set to current if the date is not set
             "style": "color: green; background-color: orange;"    // css style of the step
         },
         "step2": {
