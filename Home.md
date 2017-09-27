@@ -24,7 +24,7 @@ Allow you to display DateProperty of your objects (and their associated objects)
 
 ### On indexPage
 
-<img src="https://raw.githubusercontent.com/nevakee716/cwNetwork/master/screen/2.jpg" alt="Drawing" style="width: 95%;"/>
+<img src="https://raw.githubusercontent.com/nevakee716/Timeline/master/screen/2.jpg" alt="Drawing" style="width: 95%;"/>
 
 ## Options
 
