@@ -13,7 +13,8 @@
 * More Options
 * Support tab
 * Filter
-* Adaptable
+* Export
+* Editable
 
 
 ## Description 
