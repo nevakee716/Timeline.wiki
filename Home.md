@@ -12,6 +12,8 @@
 * SearchText Box
 * More Options
 * Support tab
+* Filter
+* Adaptable
 
 
 ## Description 
