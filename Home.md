@@ -19,6 +19,7 @@ Allow you to display DateProperty of your objects (and their associated objects)
 
 ## Screen Shot
 <img src="https://raw.githubusercontent.com/nevakee716/Timeline/master/screen/1.jpg" alt="Drawing" style="width: 95%;"/>
+Style are fully customisable by CSS, you can expend/collapse the list of associated objects. You can zoom with mouse wheel and the scale time will adapt.
 
 ## Node setup
 
