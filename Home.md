@@ -5,6 +5,7 @@
 
 ## Patch Notes
 
+* 1.2 : Allow you to group children objects by step
 * 1.1 : Work on tab, objectPage
 * 1.0 : 1st version working
 
@@ -26,8 +27,6 @@ Style are fully customisable by CSS, you can expend/collapse the list of associa
 
 ## Node setup
 
-### On indexPage
-
 <img src="https://raw.githubusercontent.com/nevakee716/Timeline/master/screen/2.jpg" alt="Drawing" style="width: 95%;"/>
 
 ## Options
@@ -35,7 +34,11 @@ Style are fully customisable by CSS, you can expend/collapse the list of associa
 
 ### Hidden Nodes : 
 
-Set the ID of the nodes you don't want to appear in the tree, the children will be display instead. (Can be use for application flux See exemples below)
+Set the ID of the nodes you don't want to appear, the children will be display instead. 
+
+### Merged Nodes :
+
+Set the ID of the nodes where you want your children to be merged by Step (see Exemple)
 
 ## Steps
 
@@ -70,6 +73,12 @@ Here is an exemple :
 }
 
 ```
+
+## Exemple 
+
+<img src="https://raw.githubusercontent.com/nevakee716/Timeline/master/screen/3.jpg" alt="Drawing" style="width: 95%;"/>
+
+
 
 
 
