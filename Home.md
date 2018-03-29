@@ -1,6 +1,6 @@
 | **Name** | **Layout Timeline** | **Version** | 
 | --- | --- | --- |
-| **Updated by** | Mathias PFAUWADEL | 1.1 |
+| **Updated by** | Mathias PFAUWADEL | 1.2 |
 
 
 ## Patch Notes
