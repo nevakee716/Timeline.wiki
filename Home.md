@@ -47,6 +47,7 @@ Use comma as a splitter
 The children objects of the selected node will be time element inside the line of the object.
 For exemple, you have a Project, under you have some Sub-Project. You want the Step to be inside the project line.
 Put the ID of the project here, and in steps make a configuration for the Sub-Project.
+The time entry will be display with custom display string + step.name
 Use comma as a splitter
 
 
