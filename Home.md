@@ -86,13 +86,19 @@ When hover an element, you can display more information, synthax is the same as 
 
 There are 4 types of time element : 
 - Range 
+
 <img src="https://raw.githubusercontent.com/nevakee716/Timeline/master/screen/10.jpg" alt="Drawing" style="width: 95%;"/>
+
 - Background
-<img src="https://raw.githubusercontent.com/nevakee716/Timeline/master/screen/13.jpg" alt="Drawing" style="width: 95%;"/>
+
+<img src="https://raw.githubusercontent.com/nevakee716/Timeline/master/screen/12.jpg" alt="Drawing" style="width: 95%;"/>
 
 - Point
-<img src="https://raw.githubusercontent.com/nevakee716/Timeline/master/screen/12.jpg" alt="Drawing" style="width: 95%;"/>
+
+<img src="https://raw.githubusercontent.com/nevakee716/Timeline/master/screen/13.jpg" alt="Drawing" style="width: 95%;"/>
+
 - Box
+
 <img src="https://raw.githubusercontent.com/nevakee716/Timeline/master/screen/11.jpg" alt="Drawing" style="width: 95%;"/>
 
 
