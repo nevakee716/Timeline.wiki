@@ -48,7 +48,6 @@ When clicking on a node, you will see different options
 If is lane is check, the objects of the node will be displayed inside the timeline
 You can have multiple level of association
 <img src="https://raw.githubusercontent.com/nevakee716/Timeline/master/screen/5.jpg" alt="Drawing" style="width: 95%;"/>
-<img src="https://raw.githubusercontent.com/nevakee716/Timeline/master/screen/6.jpg" alt="Drawing" style="width: 95%;"/>
 
 ### Collapsed By Default : 
 
@@ -68,23 +67,32 @@ This node will be hidden, and the children will be displayed instead
 
 Now, we have all our item inside the timeline, we need now to take care of the time step that will be displayed inside the timeline
 Right click on a node to create some time step
+<img src="https://raw.githubusercontent.com/nevakee716/Timeline/master/screen/6.jpg" alt="Drawing" style="width: 95%;"/>
 then click on the new step, you can right click on it to delete or rename it
+<img src="https://raw.githubusercontent.com/nevakee716/Timeline/master/screen/7.jpg" alt="Drawing" style="width: 95%;"/>
 
 ### Custom Display String : 
 
 Same as in evolve designer, this text will appear inside the time element
+<img src="https://raw.githubusercontent.com/nevakee716/Timeline/master/screen/8.jpg" alt="Drawing" style="width: 95%;"/>
+
 
 ### Tooltip : 
 
 When hover an element, you can display more information, synthax is the same as the custom display string
+<img src="https://raw.githubusercontent.com/nevakee716/Timeline/master/screen/9.jpg" alt="Drawing" style="width: 95%;"/>
 
 ### Type : 
 
 There are 4 types of time element : 
 - Range 
+<img src="https://raw.githubusercontent.com/nevakee716/Timeline/master/screen/10.jpg" alt="Drawing" style="width: 95%;"/>
 - Background
+<img src="https://raw.githubusercontent.com/nevakee716/Timeline/master/screen/11.jpg" alt="Drawing" style="width: 95%;"/>
 - Point
+<img src="https://raw.githubusercontent.com/nevakee716/Timeline/master/screen/12.jpg" alt="Drawing" style="width: 95%;"/>
 - Box
+<img src="https://raw.githubusercontent.com/nevakee716/Timeline/master/screen/13.jpg" alt="Drawing" style="width: 95%;"/>
 
 ### Start Date Property : 
 
@@ -100,6 +108,7 @@ If the end date is empty, you can select a default behaviour, the timeline can :
 - not display the time element
 - put the end date as today
 - put the end date in 5 years
+<img src="https://raw.githubusercontent.com/nevakee716/Timeline/master/screen/14.jpg" alt="Drawing" style="width: 95%;"/>
 
 
 ### Extend End Date // Children Steps : 
@@ -107,13 +116,15 @@ If the end date is empty, you can select a default behaviour, the timeline can :
 This option allow you to extend a date depending on children steps.
 
 For exemple, our application has an end date for the production phase, if our application has a component with an end date further in time, we want the end date of our application to be extended to the end date of our component
-
+before : 
+<img src="https://raw.githubusercontent.com/nevakee716/Timeline/master/screen/15.jpg" alt="Drawing" style="width: 95%;"/>
+after : 
+<img src="https://raw.githubusercontent.com/nevakee716/Timeline/master/screen/16.jpg" alt="Drawing" style="width: 95%;"/>
 
 
 ### Color : 
 
 You can choose the text, background, border of the time element
-
 
 ## Save Configuration inside evolve
 
